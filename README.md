@@ -1,16 +1,26 @@
 # Nizam ERP
 
-An Enterprise Resource Planning (ERP) system.
-
+An end-to-end Madarsa Management ERP that digitizes the entire student lifecycle, from Dakhila (admission) to final Imtihaan (examinations) and results.
+  
 > **Status:** Early setup. No application code has been added yet.
 
 ## Overview
 
-_To be written: who Nizam ERP is for and which business problems it solves._
+Nizam is built for madarsas. It brings student records, academics, hostel, accounts and staff administration into one system.
 
 ## Modules
 
-_To be decided._
+All modules below are planned.
+
+| Module | Scope |
+| --- | --- |
+| Dakhila | Student admission |
+| Hifz / Nazra | Tracking of Quran memorization (Hifz) and reading (Nazra) progress |
+| Imtihaan | Examinations and results |
+| Darul Iqama | Hostel management |
+| Zakat / Chanda | Shariah-compliant accounting for Zakat and donations |
+| Payroll | Staff payroll |
+| WhatsApp Receipts | Automated receipts sent over WhatsApp |
 
 ## Tech Stack
 
